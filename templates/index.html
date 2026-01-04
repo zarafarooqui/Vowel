@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vowel Counter</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h3>Enter the string to count the number of vowels in it</h3>
+        <form method="POST">
+            <label>Enter input string</label>
+            <input type="text" name="input_str" placeholder="Enter the string" required>
+            <br>
+            <button type="submit" class="btn">Submit</button>
+        </form>
+        {% if result is not none %}
+            <div class="result">
+                Number of vowels in "<b>{{ text }}</b>": {{ result }}
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>
